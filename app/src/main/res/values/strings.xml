@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Arushi</string>
+    <string name="accessibility_service_description">Allows Arushi to read visible non-password screen text and perform taps or scrolls only when you ask her to operate an app.</string>
+</resources>
